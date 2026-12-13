@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Este necesară cel puțin o locație a entității.",
+  "ender.doctrine.entity_configuration_unavailable": "Locațiile entității configurate nu au putut fi citite."
+}

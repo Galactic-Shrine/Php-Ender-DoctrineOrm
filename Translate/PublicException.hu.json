@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Legalább egy entitás helye szükséges.",
+  "ender.doctrine.entity_configuration_unavailable": "A konfigurált entitás helyét nem lehetett leolvasni."
+}

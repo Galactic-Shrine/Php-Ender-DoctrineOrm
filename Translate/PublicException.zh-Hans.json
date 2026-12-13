@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "需要至少一个实体地点。",
+  "ender.doctrine.entity_configuration_unavailable": "无法读取已配置的实体位置。"
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Απαιτείται τουλάχιστον μία τοποθεσία της οντότητας.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Οι θέσεις της διαμορφωμένης οντότητας δεν ήταν δυνατόν να διαβαστούν.</text>
+</translations>

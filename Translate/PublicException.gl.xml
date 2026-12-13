@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Requírese polo menos unha localización da entidade.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Non se podían ler as localizacións das entidades habilitadas.</text>
+</translations>

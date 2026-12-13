@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Требуется по крайней мере одно месторасположение."
+ender.doctrine.entity_configuration_unavailable: "Сконфигурированные объекты не могут быть прочитаны."

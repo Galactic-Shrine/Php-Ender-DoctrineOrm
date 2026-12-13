@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Hindi kukulangin sa isang lugar ng entity ang kinakailangan.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Ang nakaayos na mga lokasyon ng entity ay hindi mabasa.</text>
+</translations>

@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Det kreves minst én enhetsplassering.",
+  "ender.doctrine.entity_configuration_unavailable": "De konfigurerte plasseringene av enheten kunne ikke leses."
+}

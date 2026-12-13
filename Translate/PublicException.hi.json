@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "कम से कम एक इकाई स्थान की आवश्यकता है।",
+  "ender.doctrine.entity_configuration_unavailable": "कॉन्फ़िगर किए गए इकाई स्थानों को नहीं पढ़ा जा सकता है।"
+}

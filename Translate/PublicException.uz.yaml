@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Minimum bir bir birimlik lokaliziyiz."
+ender.doctrine.entity_configuration_unavailable: "Konfiguracionda birimlik lokalizasyonlar lugaydi."

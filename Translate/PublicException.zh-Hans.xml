@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">需要至少一个实体地点。</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">无法读取已配置的实体位置。</text>
+</translations>

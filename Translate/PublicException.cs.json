@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Vyžaduje se alespoň jedno umístění účetní jednotky.",
+  "ender.doctrine.entity_configuration_unavailable": "Nakonfigurované umístění entity nebylo možné přečíst."
+}

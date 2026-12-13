@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Ir nepieciešama vismaz viena objekta atrašanās vieta."
+ender.doctrine.entity_configuration_unavailable: "Neizdevās nolasīt konfigurētās entītijas vietas."

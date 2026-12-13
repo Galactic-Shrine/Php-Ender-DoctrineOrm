@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="si" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.entity_configuration_required" xml:space="preserve"><source>At least one entity location is required.</source><target>අඩුම වශයෙන් එක් පුද්ගලයාගේ ස්ථානය අවශ් ය වේ.</target></trans-unit>
+      <trans-unit id="ender.doctrine.entity_configuration_unavailable" xml:space="preserve"><source>The configured entity locations could not be read.</source><target>සංකීර්ණ සංකීර්ණ ස්ථාන කියවන්නට නොහැකි විය.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Ən azı bir iştirak yeri tələb olunur.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Konfiqurasiya mövzuları oxu bilmir.</text>
+</translations>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Tá suíomh eintitis amháin ar a laghad ag teastáil.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Níorbh fhéidir na suíomhanna eintiteas cumraithe a léamh.</text>
+</translations>

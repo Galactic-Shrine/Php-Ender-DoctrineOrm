@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Almeno una posizione dell&#x27;entità è richiesta.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Le posizioni delle entità configurate non potrebbero essere lette.</text>
+</translations>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Setidaknya dibutuhkan satu lokasi entitas.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Lokasi entitas yang telah dikonfigurasi tidak dapat dibaca.</text>
+</translations>

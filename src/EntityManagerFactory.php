@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\DoctrineOrm;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use Doctrine\DBAL\Connection;
 use Doctrine\ORM\Configuration;
 use Doctrine\ORM\EntityManager;
@@ -19,11 +20,19 @@ final class EntityManagerFactory
         ?CacheItemPoolInterface $MetadataCache = null,
         ?CacheItemPoolInterface $QueryCache = null,
     ): EntityManager {
-        if ($EntityDirectories === []) { throw new \InvalidArgumentException('At least one entity directory is required.'); }
+        if ($EntityDirectories === []) {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('At least one entity directory is required.'),
+                'ender.doctrine.entity_configuration_required',
+            );
+        }
         $Paths = [];
         foreach ($EntityDirectories as $Directory) {
             if (!is_string($Directory) || !is_dir($Directory) || !is_readable($Directory)) {
-                throw new \InvalidArgumentException('Entity directories must exist and be readable.');
+                throw ExceptionMessages::Attach(
+                    new \InvalidArgumentException('Entity directories must exist and be readable.'),
+                    'ender.doctrine.entity_configuration_unavailable',
+                );
             }
             $Paths[] = realpath($Directory);
         }

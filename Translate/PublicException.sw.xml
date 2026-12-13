@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Angalau eneo moja la mwili linahitajika.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Maeneo yaliyoundwa ya chombo hayakuweza kusomwa.</text>
+</translations>

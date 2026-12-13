@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Zahteva se vsaj ena lokacija subjekta.",
+  "ender.doctrine.entity_configuration_unavailable": "Nastavljenih lokacij entitet ni bilo moč prebrati."
+}

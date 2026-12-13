@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Blokavimo vieta turi būti bent viena.",
+  "ender.doctrine.entity_configuration_unavailable": "Nepavyko perskaityti konfigūruotų objekto vietų."
+}

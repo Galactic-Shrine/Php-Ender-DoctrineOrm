@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Потребна је најмање једна локација ентитета."
+ender.doctrine.entity_configuration_unavailable: "Конфигурисане локације ентитета нису могуће прочитати."

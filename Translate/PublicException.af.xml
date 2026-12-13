@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Ten minste &#x27;n entiteit se ligging is vereis.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Die geïntegreerde entiteitslokasies kon nie lees nie.</text>
+</translations>

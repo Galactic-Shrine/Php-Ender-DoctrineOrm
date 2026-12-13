@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">අඩුම වශයෙන් එක් පුද්ගලයාගේ ස්ථානය අවශ් ය වේ.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">සංකීර්ණ සංකීර්ණ ස්ථාන කියවන්නට නොහැකි විය.</text>
+</translations>

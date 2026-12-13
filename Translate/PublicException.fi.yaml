@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Tarvitaan vähintään yksi yhteisön sijainti."
+ender.doctrine.entity_configuration_unavailable: "Konfiguroituja yksikköjen sijaintipaikkoja ei voitu lukea."

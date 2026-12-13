@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "At least one entity location is required."
+ender.doctrine.entity_configuration_unavailable: "The configured entity locations could not be read."

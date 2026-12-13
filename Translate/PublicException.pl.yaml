@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Wymagana jest co najmniej jedna lokalizacja jednostki."
+ender.doctrine.entity_configuration_unavailable: "Konfigurowane lokalizacje podmiotów nie mogły być odczytane."

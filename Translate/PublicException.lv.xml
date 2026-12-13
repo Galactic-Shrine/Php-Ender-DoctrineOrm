@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Ir nepieciešama vismaz viena objekta atrašanās vieta.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Neizdevās nolasīt konfigurētās entītijas vietas.</text>
+</translations>

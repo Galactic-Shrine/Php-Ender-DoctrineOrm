@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Mindestens ein Entity-Standort ist erforderlich.",
+  "ender.doctrine.entity_configuration_unavailable": "Die konfigurierten Entity-Standorte konnten nicht gelesen werden."
+}

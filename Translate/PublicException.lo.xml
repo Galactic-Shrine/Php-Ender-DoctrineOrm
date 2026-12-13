@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່ທີ່ຢູ່.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">ສະຖານທີ່ຂອງອຸປະກອນທີ່ຖືກສ້າງຕັ້ງຂຶ້ນບໍ່ສາມາດໄດ້ຮັບການສື່ຫຍໍ້.</text>
+</translations>

@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Der kræves mindst én lokalisering af enheden.",
+  "ender.doctrine.entity_configuration_unavailable": "De konfigurerede enhedspladser kunne ikke læses."
+}

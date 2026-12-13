@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Almeno una posizione dell'entità è richiesta."
+ender.doctrine.entity_configuration_unavailable: "Le posizioni delle entità configurate non potrebbero essere lette."

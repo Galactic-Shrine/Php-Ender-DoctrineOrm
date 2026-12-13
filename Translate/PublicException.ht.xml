@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Minimum yon entitasyon se bezwen.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Konfigurasyon sit la nan entite yo pa ka rele.</text>
+</translations>

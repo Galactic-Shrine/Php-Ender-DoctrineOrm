@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Ten minste één locatie van de entiteit is vereist.",
+  "ender.doctrine.entity_configuration_unavailable": "De geconfigureerde locatie van de entiteit kon niet worden gelezen."
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">د کمې د واحد د موقعیت اړتیا لري.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">د جوړ شوي د انټیټ موقعیتونه کولای شي نه وي.</text>
+</translations>

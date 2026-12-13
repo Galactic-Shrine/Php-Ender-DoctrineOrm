@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "É necessária pelo menos uma localização de entidade.",
+  "ender.doctrine.entity_configuration_unavailable": "Não foi possível ler as localizações configuradas da entidade."
+}

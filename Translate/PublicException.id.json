@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Setidaknya satu lokasi entitas diperlukan.",
+  "ender.doctrine.entity_configuration_unavailable": "Lokasi entitas yang dikonfigurasi tidak dapat dibaca."
+}

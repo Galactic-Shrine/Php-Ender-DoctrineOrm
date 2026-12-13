@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">तर, कम से कम एक संस्थाको स्थान आवश्यक छ ।</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">जतिबेला उनीहरुले बिलिङ गर्छन्, त्यतिबेला नै यहाँ कारोबार देखिन्छ।</text>
+</translations>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">ต้องการอย่างน้อยหนึ่งตําแหน่งขององค์กร</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">ไม่สามารถอ่านตําแหน่งที่กําหนดขององค์กรได้</text>
+</translations>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="zh-Hant" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.entity_configuration_required" xml:space="preserve"><source>At least one entity location is required.</source><target>需要至少一個實體位置。</target></trans-unit>
+      <trans-unit id="ender.doctrine.entity_configuration_unavailable" xml:space="preserve"><source>The configured entity locations could not be read.</source><target>已設定的實體位置無法被讀取。</target></trans-unit>
+    </body>
+  </file>
+</xliff>

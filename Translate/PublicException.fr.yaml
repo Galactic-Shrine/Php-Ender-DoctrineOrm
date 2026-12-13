@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Au moins un emplacement d’entité est requis."
+ender.doctrine.entity_configuration_unavailable: "Les emplacements d’entités configurés n’ont pas pu être lus."

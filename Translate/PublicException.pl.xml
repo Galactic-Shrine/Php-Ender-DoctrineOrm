@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Wymagana jest co najmniej jedna lokalizacja jednostki.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Konfigurowane lokalizacje podmiotów nie mogły być odczytane.</text>
+</translations>

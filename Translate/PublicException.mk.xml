@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Потребна е најмалку една локација на субјектот.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Конфигурираните локации на субјектот не можат да се читаат.</text>
+</translations>

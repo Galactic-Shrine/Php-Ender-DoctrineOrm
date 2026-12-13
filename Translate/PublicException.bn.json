@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "অন্তত একটি পার্টিশন উল্লেখ করা আবশ্যক ।",
+  "ender.doctrine.entity_configuration_unavailable": "কনফিগার করা এনটিটিটি পড়া যায়নি।"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="xh" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.entity_configuration_required" xml:space="preserve"><source>At least one entity location is required.</source><target>Umkhakha ye-entity yeentity yeentity yeentity yeentity yeentity yeentity yeentity yeentity yeentity yeentity.</target></trans-unit>
+      <trans-unit id="ender.doctrine.entity_configuration_unavailable" xml:space="preserve"><source>The configured entity locations could not be read.</source><target>Iindawo ze-entity ze-configured ayikwazi ukufumana.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

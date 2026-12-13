@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Vyžaduje sa aspoň jedno miesto subjektu.",
+  "ender.doctrine.entity_configuration_unavailable": "Nakonfigurované umiestnenie objektu nebolo možné prečítať."
+}

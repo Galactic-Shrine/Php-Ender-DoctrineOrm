@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "최소 1개의 법인 위치가 필요합니다."
+ender.doctrine.entity_configuration_unavailable: "구성 된 법인 위치는 읽을 수 없습니다."

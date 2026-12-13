@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Að minnsta kosti einn staðsetningu er nauðsynlegt."
+ender.doctrine.entity_configuration_unavailable: "Þessar staðsetningar var ekki hægt að lesa."

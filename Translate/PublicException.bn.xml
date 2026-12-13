@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">অন্তত একটি পার্টিশন উল্লেখ করা আবশ্যক ।</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">কনফিগার করা এনটিটিটি পড়া যায়নি।</text>
+</translations>

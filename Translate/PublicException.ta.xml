@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">தேவையான அளவு ஒரு அலுவலகம் தேவைப்படுகிறது.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">Configured entity locations என்பதன் விரிவாக்கம் எழுதப்படவில்லை.</text>
+</translations>

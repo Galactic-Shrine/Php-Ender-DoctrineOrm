@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Потребна е најмалку една локација на субјектот.",
+  "ender.doctrine.entity_configuration_unavailable": "Конфигурираните локации на субјектот не можат да се читаат."
+}

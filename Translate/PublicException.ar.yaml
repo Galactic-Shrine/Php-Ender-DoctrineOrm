@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "ويلزم وجود موقع واحد على الأقل للكيانات."
+ender.doctrine.entity_configuration_unavailable: "ولا يمكن قراءة مواقع الكيانات المكوّنة."

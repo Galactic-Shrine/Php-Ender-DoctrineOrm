@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "En azından bir varlık konumu gereklidir.",
+  "ender.doctrine.entity_configuration_unavailable": "yapılandırılmış varlık yerleri okunamadı."
+}

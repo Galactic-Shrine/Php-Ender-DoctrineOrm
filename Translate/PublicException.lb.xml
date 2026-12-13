@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.entity_configuration_required">Et gëtt mindestens eng Entitéit Placement erfordert.</text>
+  <text key="ender.doctrine.entity_configuration_unavailable">De Konfiguréiert Entitéit Plazen konnten net geléiert ginn.</text>
+</translations>

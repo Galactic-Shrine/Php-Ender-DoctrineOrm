@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "少なくとも1つの組織の場所が必要です。",
+  "ender.doctrine.entity_configuration_unavailable": "構成されたエンティティティのロケーションは読み込めません。"
+}

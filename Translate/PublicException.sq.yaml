@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Kërkohet të paktën një vend i njësisë."
+ender.doctrine.entity_configuration_unavailable: "Vendet e konfiguruara të njësive nuk mund të lexoheshin."

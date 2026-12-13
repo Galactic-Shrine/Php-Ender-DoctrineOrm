@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "Minst en enhet plats krävs.",
+  "ender.doctrine.entity_configuration_unavailable": "De konfigurerade enhetsplatserna kunde inte läsas."
+}

@@ -1,0 +1,2 @@
+ender.doctrine.entity_configuration_required: "Cần phải có ít nhất một vị trí thực thể."
+ender.doctrine.entity_configuration_unavailable: "Không thể đọc vị trí thực thể đã cấu hình."

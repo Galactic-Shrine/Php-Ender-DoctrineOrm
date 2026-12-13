@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.entity_configuration_required": "ต้องการอย่างน้อยหนึ่งตําแหน่งขององค์กร",
+  "ender.doctrine.entity_configuration_unavailable": "ไม่สามารถอ่านตําแหน่งที่กําหนดขององค์กรได้"
+}
