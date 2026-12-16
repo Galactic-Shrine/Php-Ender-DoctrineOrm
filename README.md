@@ -1,20 +1,41 @@
-# Ender Doctrine ORM
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Package optionnel **ender/doctrine-orm** : ender/doctrine-dbal, Doctrine ORM ^3.8 et PSR Cache. Version verrouillée : ORM 3.8.0.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Doctrine ORM</h1>
 
-```php
-$EntityManager = \GalacticShrine\Ender\DoctrineOrm\EntityManagerFactory::Create(
-    $Connection,
-    [$Project . '/src/Entity'],
-    MetadataCache: $MetadataCache,
-    QueryCache: $QueryCache,
-);
-```
+<p align="center"><strong>Nom court</strong> Ender Doctrine ORM<br />
+<strong>Acronyme</strong> G.S.E.D.O.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-DoctrineOrm<br />
+<strong>Paquet Composer</strong> ender/doctrine-orm</p>
 
-Mapping par attributs Doctrine, objets paresseux natifs PHP 8.4, aucune création automatique de table. persist/flush, repositories, relations, transactions et verrouillage optimiste restent les API natives Doctrine.
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-Les deux caches PSR-6 sont facultatifs et valent null par défaut. En exploitation, fournir des pools avec des espaces de noms distincts par application/configuration de mapping. L'application contrôle le cycle de vie de l'EntityManager : clear entre les travaux d'un worker, nouvelle instance après fermeture sur erreur.
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Les schémas applicatifs évoluent via les migrations. SchemaTool n'est utilisé directement que dans les bases jetables des tests. Les types GsId tiers ne sont pas enregistrés automatiquement.
+<p align="center">Ender Doctrine ORM relie les entités PHP d’une application Ender à Doctrine ORM et s’appuie sur Doctrine DBAL pour accéder à la base. <a href="GUIDE.md">Guide technique</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-[Conteneur Ender et migration](../Php-Ender-Documentation/DOCTRINE.md).
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
+
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-DoctrineOrm/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+<h2 align="center">Licence</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
